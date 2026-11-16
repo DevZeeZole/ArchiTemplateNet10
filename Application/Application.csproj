@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- 1A.1B.1C.1D -->
+		<!-- A : UPGRADE VERSION-->
+		<!-- B : LTS Version -->
+		<!-- C : Tag Version -->
+		<!-- D : Release Version -->
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyVersion>1.0.0.001</AssemblyVersion>
+		<FileVersion>1.0.0.001</FileVersion>
+		<Version>1.0.0.001</Version>
+		<InformationalVersion>ZeeZoleAI POC - ReleaseDate - 2026-11-16</InformationalVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Domain\Domain.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="16.1.1" />
+	</ItemGroup>
+
+</Project>

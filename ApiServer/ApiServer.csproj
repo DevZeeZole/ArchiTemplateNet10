@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<!-- 1A.1B.1C.1D -->
+		<!-- A : UPGRADE VERSION-->
+		<!-- B : LTS Version -->
+		<!-- C : Tag Version -->
+		<!-- D : Release Version -->
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyVersion>1.0.0.001</AssemblyVersion>
+		<FileVersion>1.0.0.001</FileVersion>
+		<Version>1.0.0.001</Version>
+		<InformationalVersion>ZeeZoleAI POC - ReleaseDate - 2026-11-16</InformationalVersion>
+		<!-- Optional overrides of appsettings.json (connection string, JWT key). Shared with Infrastructure.csproj for dotnet-ef design time. -->
+		<UserSecretsId>0d95298f-dfc7-4e6c-85db-8b317605ba87</UserSecretsId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="16.1.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.1">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Application\Application.csproj" />
+		<ProjectReference Include="..\Infrastructure\Infrastructure.csproj" />
+	</ItemGroup>
+
+</Project>

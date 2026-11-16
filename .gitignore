@@ -1,0 +1,22 @@
+# Rider / IntelliJ
+.idea/
+*.iml
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.exe
+*.dll
+bin/
+obj/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+logs/
